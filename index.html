@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="卓卓嚴選 2026 中秋商品目錄，26 款中秋好禮一次瀏覽。">
+  <meta property="og:title" content="卓卓嚴選｜2026 中秋好禮">
+  <meta property="og:description" content="把想念，裝進一盒好味道。26 款中秋好禮一次瀏覽。">
+  <title>卓卓嚴選｜2026 中秋好禮</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#top"><b>月</b><span><strong>卓卓嚴選</strong><small>2026 中秋好禮</small></span></a>
+    <a class="head-cta contact" target="_blank" rel="noopener">想購買找卓卓 ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p>MID-AUTUMN GIFT COLLECTION · 2026</p>
+        <h1>把想念，<em>裝進一盒好味道</em></h1>
+        <div class="desc">從鹹香海味、暖心甜點到清爽飲品，<br>26 款中秋好禮，替你把心意送得剛剛好。</div>
+        <a href="#catalog">開始挑選</a>
+      </div>
+      <div class="moon"><small>花好</small><strong>月圓</strong></div>
+    </section>
+
+    <section class="stats">
+      <div><b>26</b><span>款精選商品</span></div>
+      <div><b>3</b><span>大送禮分類</span></div>
+      <p>好吃、好看、好送禮<br><strong>今年中秋不再選擇困難</strong></p>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="title">
+        <div><p>ZHUO ZHUO'S PICKS</p><h2>卓卓中秋選品</h2></div>
+        <span>點擊商品圖片，即可放大查看完整介紹</span>
+      </div>
+      <nav id="filters" aria-label="商品分類"></nav>
+      <div class="grid" id="products"></div>
+    </section>
+
+    <section class="bottom-cta">
+      <div class="mini-moon">中秋</div>
+      <div><small>FOUND SOMETHING YOU LOVE?</small><h2>看到喜歡的，交給卓卓就好</h2><p>想了解商品、送禮搭配或數量，直接點擊按鈕找卓卓聊聊。</p></div>
+      <a class="contact" target="_blank" rel="noopener">想購買找卓卓 ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>卓卓嚴選 · 2026 中秋商品目錄</span>
+    <span>商品圖片僅供參考，實際內容與供貨狀況請洽卓卓確認。</span>
+    <b>禁止酒駕・未滿十八歲禁止飲酒</b>
+  </footer>
+
+  <a class="mobile contact" target="_blank" rel="noopener"><span>想購買找卓卓</span><b>立即詢問 ↗</b></a>
+  <div class="modal" id="modal" hidden>
+    <button class="shade" aria-label="關閉"></button>
+    <div class="pop">
+      <button class="close" aria-label="關閉">×</button>
+      <img id="modal-img" alt="">
+      <div><small id="modal-cat"></small><h3 id="modal-name"></h3><p>建議售價 <b id="modal-price"></b></p><a class="contact" target="_blank" rel="noopener">想購買找卓卓 ↗</a></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
